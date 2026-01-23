@@ -25,17 +25,11 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
-mlartifacts/
-mlruns/
-.mlruns
-.mlartifacts
-mlruns/1/models/
 
 # Ignore MLflow experiment logs
 mlruns/
 mlartifacts/
-D:\Data Science (Atomcamp)\Python\reddit-text-analytics\mlruns\1
-D:\Data Science (Atomcamp)\Python\reddit-text-analytics\mlartifacts
+
 
 
 # PyInstaller
