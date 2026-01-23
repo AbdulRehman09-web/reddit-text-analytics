@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Reddit Text Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>🚀 Reddit Text Analytics</h1>
+        <p>Clean, preprocess, and analyze Reddit text instantly</p>
+
+        <textarea id="inputText" placeholder="Paste Reddit text here..."></textarea>
+
+        <button onclick="analyzeText()">Analyze Text</button>
+
+        <div id="result" class="result hidden">
+            <h3>Processed Output</h3>
+            <p id="outputText"></p>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

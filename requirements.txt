@@ -1,0 +1,14 @@
+pandas 
+numpy
+scikit-learn
+matplotlib
+seaborn
+nltk
+Flask
+flask-cors
+wordcloud
+mlflow
+gunicorn
+dvc
+lightgbm
+xgboost
